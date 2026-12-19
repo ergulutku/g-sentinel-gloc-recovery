@@ -7,7 +7,7 @@ Conceptual technical design for Python-based avionic G-LOC detection and autonom
 
 ---
 
-## 📌 Overview
+## Overview
 High-G maneuvers expose pilots to the risk of **G-induced Loss of Consciousness (G-LOC)**, where sustained vertical acceleration ($G_z$) reduces cerebral blood flow and can lead to sudden incapacitation.
 
 **G-Sentinel** is a conceptual engineering study investigating how a lightweight, telemetry-driven state machine written in **Python** could:
@@ -18,7 +18,7 @@ High-G maneuvers expose pilots to the risk of **G-induced Loss of Consciousness 
 
 ---
 
-## 🎯 Role & Scope
+## Role & Scope
 - **Role:** Author & Systems Designer
 - **Timeline:** Conceptual technical design drafted in December 2025
 - **Language / Focus:** Python, telemetry signal logic, finite state machines (FSM), safety-critical design thinking
@@ -26,7 +26,7 @@ High-G maneuvers expose pilots to the risk of **G-induced Loss of Consciousness 
 
 ---
 
-## ⚙️ System Architecture
+## System Architecture
 
 The planned logic pipeline is structured into four modular stages:
 
@@ -56,7 +56,7 @@ When `RECOVERY_ACTIVE` engages, the conceptual logic prioritizes stability and m
 
 ---
 
-## 🧩 Illustrative Pseudo-Logic (Python)
+## Illustrative Pseudo-Logic (Python)
 
 ```python
 # Conceptual state evaluation snippet (educational pseudo-code only)
